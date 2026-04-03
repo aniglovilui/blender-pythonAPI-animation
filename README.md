@@ -21,7 +21,7 @@ This work consists of three parts: [Rubik's Cube](#1-rubiks-cube), [System of ce
 
 ### 1. Rubik's Cube
 
-**Procedural generation of a 3x3x3 Rubik's cube and animation of rotations of random faces.**
+**Procedural generation of a 3x3 Rubik's cube and animation of rotations of random faces.**
 ![Rubik's Cube](rubiks-cube/animation-rubiks_cube.gif)
 
 The script automatically creates a 3D model of a Rubik's Cube and animates a sequence of random rotations of its faces.
